@@ -1,0 +1,33 @@
+{
+  "_README": "Per-batch SOURCE OF TRUTH for the resilient pipeline. Copy to state-<mon>27.json at the start of a batch. RULES: one small step per turn; after each action update this file then stop (tiny payload). Status vocab = pending | in_progress | done | verified | n/a. 'done' = the action ran; 'verified' = disk evidence was Read-checked. ONLY 'verified' releases the next step. On any silent stall / malformed turn / restart, follow CLAUDE.md §9 (read this file, reconcile against disk -- trust disk over JSON, resume at first non-verified step).",
+  "batch": "<mon><yy>",
+  "month_label": "<Month YYYY>",
+  "market": "SG-only",
+  "season_hook": "<seasonal hook, SG-only, no Malay, no pork>",
+  "schema_version": 1,
+  "design_chat": "<which Claude Design chat this batch runs in>",
+  "updated_utc": "<ISO-8601 UTC>",
+  "current_step": "0",
+  "steps": {
+    "Step0_style_skill_linked": { "status": "pending", "evidence": "Design system linked to GitHub EclairAikome/Grillllll-More- + that skill written into Design-side CLAUDE.md", "note": "PRE-FLIGHT GATE: the distilled artwork style skill (style-guide.md = visual-DNA SSOT) must be linked to the Ajinomoto Dry Foods Design System BEFORE Step A, so the Design agent auto-reads & obeys it. Also instruct the agent to self-audit every render against style-guide and report violations. Do NOT open A until verified." },
+    "A_design_halfbaked": { "status": "pending", "evidence": "posts/*-<mon>26.html in Claude Design", "note": "7 SKU posts + 1-2 interactive (vote/quiz); variety matrix rotated; shot list captured" },
+    "B_prompts":          { "status": "pending", "evidence": "prompts-<mon>26.md" },
+    "C_generate_capture": { "status": "pending", "note": "one image per turn; Read-verify + blob_size dedupe" },
+    "D_chroma_key":       { "status": "pending", "note": "one cut per turn; Read corners transparent" },
+    "E_feed_export":      { "status": "pending", "note": "paste attachments + mapping; Design fills + exports" },
+    "F_download_archive": { "status": "pending", "note": "trusted-click card; unzip; 9x 1080x1350; bottom 200px not blank; copy to S:" }
+  },
+  "images": [
+    { "id": "01-<sku>-<desc>", "kind": "cut", "gen": "pending", "saved": null, "blob_size": null, "keyed": "pending", "keyed_file": null, "fed": "pending", "note": "" },
+    { "id": "11-<sku>-hero",   "kind": "hero", "gen": "pending", "saved": null, "blob_size": null, "keyed": "n/a", "keyed_file": null, "fed": "pending", "note": "" }
+  ],
+  "export": {
+    "download_card": "pending",
+    "zip_path": null,
+    "internal_structure": null,
+    "jpeg_count_expected": 9,
+    "jpegs_verified": [],
+    "archived_to": null
+  },
+  "blockers": []
+}

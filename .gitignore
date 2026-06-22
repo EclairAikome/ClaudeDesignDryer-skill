@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+
+# Local batch state copies (the template is tracked; live per-month state lives in the project, not here)
+state-*27.json
+state-*26.json
