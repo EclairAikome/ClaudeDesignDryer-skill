@@ -77,7 +77,7 @@
 
 ## 步骤 E — 喂图进 Claude Design + 导出
 
-**优先挂载文件夹**（`S:\...\Bella Tan\_<mon>26-ai-photo-assets\`），但**重新授权会弹原生 Chrome File System Access 框，扩展/页面/computer-use 都点不到**，需真人点 Allow。主人不在时走**粘贴路线**：
+**优先挂载文件夹**（`<MOUNT_ROOT>\_<mon>26-ai-photo-assets\`），但**重新授权会弹原生 Chrome File System Access 框，扩展/页面/computer-use 都点不到**，需真人点 Allow。主人不在时走**粘贴路线**：
 - `powershell -File scripts/set_clip.ps1 -Src <png>`（写 "PNG" + CF_BITMAP 兜底，STA）→ 点 Design chat 输入框 → CDP `ctrl+v` → 出现附件 chip。一条消息 14 个附件验证过没问题。
 - 粘贴前**先清掉输入框残留的旧附件 chip**（草稿跨刷新会留存）。
 - 全部贴好后打一段**映射文本**：按附件顺序写「第 N 张 → 哪个 post 的哪个占位（hero 全出血 / 杯①②③ / ICED / HOT / cut 位…）」，加「透明 cut 直接放、不加背景投影；hero 全出血、文字层在上」「存进 `assets/photos/<mon>26/`」「全部填完后直接导出全套 JPEG 1080×1350 并报告状态」，发送。
@@ -94,9 +94,9 @@
 
 1. 找下载卡：chat 是虚拟列表，先定位**含中文导出指令的那个滚动容器**，滚到底；`find` 拿下载卡 ref。
 2. **坐标必须 JS 现算，别凭上一张截图盲点**：窗口 `innerWidth` 在 1008/1280/1512/1568 间乱跳。方法：JS 找 innerText 以 "Download" 开头、`length<80` 的元素，重导后 DOM 有多张旧+新卡，只挑视口内可见（`0<rect.top<innerHeight`）的**最后一张**；截图坐标 = `rect 中心 × (截图宽 / innerWidth)`；再 `mcp__Claude_in_Chrome__computer` `left_click` 那坐标（**可信手势，JS 合成 click 不下载**）。
-3. **下载文件名永远是项目名** `Ajinomoto Dry Foods Design System (N).zip`（不是按月命名），别被骗。9 张 JPEG 约 2.4 MB，下到 `C:\Users\eclairjili\Downloads`。
+3. **下载文件名永远是项目名** `Ajinomoto Dry Foods Design System (N).zip`（不是按月命名），别被骗。9 张 JPEG 约 2.4 MB，下到 `<DOWNLOADS>`。
 4. `Expand-Archive` 到临时目录验证：zip 内结构**按月会变**（`<mon>-jpg\01..09.jpg`，或 Dec/Jan 那种 `exports/<mon>26/`），9 张全 1080×1350（System.Drawing 验尺寸 + **Read 目检 2–3 张，尤其底部 200px 不空白**）。
-5. 复制到归档：`S:\SALES AND MARKETING - INTERN\Interns\Ji Li\Dry products\IG Calendar <Month> <Year>\Final JPEGs\<mon>-jpg\`（镜像已有月份结构，路径速查见 `project-config.md`）。
+5. 复制到归档：`<ARCHIVE_ROOT>\IG Calendar <Month> <Year>\Final JPEGs\<mon>-jpg\`（镜像已有月份结构，路径速查见 `project-config.md`）。
 
 **F / 重导出的血泪坑**
 - **导出后 renderer 常冻**（screenshot 30s 超时），但 `javascript_tool` 仍可用；`navigate` 重载项目基址解冻（聊天/下载卡云端保留）。**首次点下载卡常因 renderer 正冻而不触发**——reload→现算坐标→再点即成。

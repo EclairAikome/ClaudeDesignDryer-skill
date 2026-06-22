@@ -1,10 +1,10 @@
-# Bella Tan style guide — Ajinomoto Instagram post visuals
+# House style guide: Ajinomoto Instagram post visuals
 
-Distilled from ~30 finished posts in `Artwork - Bella's version` (One Piece × Ajinomoto
+Distilled from ~30 finished posts by the previous in-house designer (One Piece x Ajinomoto
 gyoza collab, product posts, engagement posts, POSM). This is the visual DNA to reproduce
 for the **dry-food calendar** (AGF Blendy Coffee, Tumix, Seri-Aji, Mayonnaise, Hondashi,
 MSG, Aji-Shio). The IP (One Piece / TOEI) is collab-specific and is **dropped** for dry
-food — keep everything else.
+food; keep everything else.
 
 ---
 
@@ -63,7 +63,7 @@ Headline sizing on the 4500 canvas: ~260–360 px cap height for primary headlin
 ## 4. Colour
 
 **One dominant saturated background colour per post**, chosen to echo the SKU's packaging.
-Sampled from Bella's finished files:
+Sampled from the previous designer's finished files:
 
 | Hex | Use seen |
 |---|---|
@@ -105,7 +105,7 @@ Accents: cyan highlight bars (~`#5FD0E0`), yellow "ground" strips (~`#F4D21E`), 
 
 ## 6. Layout archetypes (rotate these for variety)
 
-Bella never repeated the same composition twice in a series. Six recurring archetypes:
+The previous designer never repeated the same composition twice in a series. Six recurring archetypes:
 
 - **A — Hero packshot + prop:** product centered/lower, one supporting subject beside it,
   flat colour or patterned bg. (Product post 1/3)
@@ -159,7 +159,7 @@ with a faint tint and centred text describing exactly what photo goes there, e.g
 Then return a short note listing the photos needed for that post. When the user uploads,
 swap each placeholder for the real image at the same box and re-render.
 
-## 9. Finishing touches Bella consistently applied
+## 9. Finishing touches the previous designer consistently applied
 
 - Soft drop shadow under every packshot and cut-out (grounds it on the colour).
 - Headline outline stroke ≈ 3–4% of cap height.

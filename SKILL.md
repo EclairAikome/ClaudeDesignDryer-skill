@@ -1,6 +1,6 @@
 ---
 name: ig-design-pipeline
-description: "**仅批量/整月**用 Claude Design + 网页版 ChatGPT 流水线创作 Instagram 图片时调用（单张一次性 post 不走本 skill）。六步 A→F：设计半成品→出图→去背→喂图填占位→导出 1080×1350 归档；网页订阅 quota 免费出图。开跑前须确认 Design 已关联风格 skill repo。含求生协议、Kaily 雷区、SG-only 规则、状态机续跑。主用于 Ajinomoto 月度 IG 日历（7 SKU）。"
+description: "**仅批量/整月**用 Claude Design + 网页版 ChatGPT 流水线创作 Instagram 图片时调用（单张一次性 post 不走本 skill）。六步 A→F：设计半成品→出图→去背→喂图填占位→导出 1080×1350 归档；网页订阅 quota 免费出图。开跑前须确认 Design 已关联风格 skill repo。含求生协议、客户 雷区、SG-only 规则、状态机续跑。主用于 Ajinomoto 月度 IG 日历（7 SKU）。"
 license: MIT
 compatibility: claude-code
 allowed-tools:
@@ -83,10 +83,10 @@ allowed-tools:
 - **Halal：不出现猪肉**（牛排=beef，汤=鸡）。
 - **variety matrix**：每个 SKU 相对自己过往月份轮换；相邻 post 之间 archetype + 背景色**不重复**（≥3 轴不同）。
 - **产品名/chip 不得遮挡产品**（瓶身/瓶盖/包装）；水印不压产品包。
-- **Kaily 命名雷区**（逐张 Read 核对，agent 易默认错）：Blendy chip = `6 CAPSULES`（不是 PODS）、`NO SUGAR`（不是 UNSWEETENED）；投票/胶囊色 **绿=No Sugar、蓝=Less Sugar**；Blendy logo **无 drop-shadow**；MSG 用 **72g sachet**（`MSG72g.png`，已是干净透明 cut-out，**不要 chroma_key**）。
+- **客户 命名雷区**（逐张 Read 核对，agent 易默认错）：Blendy chip = `6 CAPSULES`（不是 PODS）、`NO SUGAR`（不是 UNSWEETENED）；投票/胶囊色 **绿=No Sugar、蓝=Less Sugar**；Blendy logo **无 drop-shadow**；MSG 用 **72g sachet**（`MSG72g.png`，已是干净透明 cut-out，**不要 chroma_key**）。
 - **SG-only（自 Nov 2026 批次起）**：overlay 文案一律英文（中文可），不出现马来文 overlay，不做马来西亚专属节日。产品包装上**固有**的马来文（真实零售包装）可接受，只有设计叠加文字必须英文。
 
-> 完整雷区清单 + Kaily 修订历史 + SG 钩子 → `references/rules-and-landmines.md`。
+> 完整雷区清单 + 客户 修订历史 + SG 钩子 → `references/rules-and-landmines.md`。
 
 ---
 
@@ -108,7 +108,7 @@ allowed-tools:
 ### humanizer（全局常驻）—— 用本 skill 写 IG Caption 文案时必过
 - **硬规则**：只要用本 skill **写 IG Caption / 配文**，交付前**必须过 humanizer**（全局 CLAUDE.md 规定 humanizer 对 IG caption 等面向人类文案始终生效）。
 - 落地：**不用 em dash（— / –）**；去 AI 腔词（vibrant/tapestry/testament/delve/underscore/showcase…）；不堆三段式与"inline-header 加冒号"清单；句长有长有短；多一点具体细节、少空泛。
-- post 上的 headline/tagline 是短设计文字，按品牌/Kaily 规则写即可；但凡是**成段的 caption 文案**，一律先 humanizer 再交付。内部跑「草稿→自审→定稿」，只给定稿。
+- post 上的 headline/tagline 是短设计文字，按品牌/客户 规则写即可；但凡是**成段的 caption 文案**，一律先 humanizer 再交付。内部跑「草稿→自审→定稿」，只给定稿。
 
 ### 不相关（跑图时不调）
 `grill-me`、`market-survey`、文档类（docx/pptx/xlsx/pdf）与本流水线无交集。`skill-creator` 仅在要改本 skill 本身时用。
@@ -154,7 +154,7 @@ powershell -File scripts/set_clip.ps1 -Src <png>          # STA，PNG 进剪贴�
 | 需要 | 读这个 |
 |---|---|
 | 每步详细操作 + 血泪坑（黑底/品红失效、renderer 冻结、下载卡坐标现算、剪贴板被串改…） | `references/workflow.md` |
-| 完整 Kaily 7 条雷区 + 修订历史 + SG-only 规则 + 长期规则 | `references/rules-and-landmines.md` |
+| 完整 客户 7 条雷区 + 修订历史 + SG-only 规则 + 长期规则 | `references/rules-and-landmines.md` |
 | 求生协议详解 + 「工具调用写成文本」防故障基建 + 状态机续跑全文 | `references/resilience-and-state.md` |
 | Ajinomoto 项目专属：7 SKU、Design/ChatGPT 句柄 URL、归档路径、命名约定、FY 进度 | `references/project-config.md` |
 | 频道视觉 DNA / 风格单一真相（画布·字体·配色·图层栈·6 archetype·variety matrix）+ Step 0 关联说明 | `distilled-artwork-style-skill/style-guide.md` + `…/README.md` |

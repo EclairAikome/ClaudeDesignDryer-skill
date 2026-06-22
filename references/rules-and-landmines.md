@@ -1,18 +1,18 @@
-# rules-and-landmines.md — 长期规则 / Kaily 雷区 / SG-only
+# rules-and-landmines.md — 长期规则 / 客户 雷区 / SG-only
 
 > 这些是**跨所有月份长期生效**的硬约束。每月新生成后**逐张 Read 核对**（设计 agent 易默认踩雷）。
 
 ---
 
-## Kaily 的 7 条雷区（client 反馈，逐张审计）
+## 客户 的 7 条雷区（client 反馈，逐张审计）
 
-客户 **Kaily** 复审 July 2026 日历后给的修改意见，归纳为 7 类长期雷区：
+客户 **客户** 复审 July 2026 日历后给的修改意见，归纳为 7 类长期雷区：
 
 1. **命名/品牌词**：Blendy Portion 用 **`NO SUGAR`**（不是 `UNSWEETENED`）、**`6 CAPSULES`**（不是 `6 PODS` / `PODS`）。quiz/vote 题面同样不许出现 `UNSWEETENED`。
 2. **水印/serving-suggestion caption 压住产品包** → 移开，不与 packshot 重叠。
 3. **弱 tagline / 无意义标语** → 换掉（可退而用纯产品名）。
 4. **产品名被包装或 chip 遮挡** → 重新摆位，完整可读（瓶身/瓶盖/包装都不许压）。
-5. **错的/旧的产品图** → 用 Kaily 指定图。MSG 用 **`MSG72g.png`**（72g 回收装 sachet，已是干净透明 cut-out，**不要 chroma_key**，直接当 cut-out 喂进各月 aji-no-moto post）。
+5. **错的/旧的产品图** → 用 客户 指定图。MSG 用 **`MSG72g.png`**（72g 回收装 sachet，已是干净透明 cut-out，**不要 chroma_key**，直接当 cut-out 喂进各月 aji-no-moto post）。
 6. **串味元素**：绿色 Blendy 胶囊属于 **No Sugar** 款；**Less Sugar 是蓝色**。少糖款别放绿胶囊。投票配色 **绿=No Sugar、蓝=Less Sugar**。
 7. **Blendy logo 投影** → 去掉，logo 必须 flat/clean（白 logo 压深底，无 drop-shadow）。
 
@@ -47,15 +47,15 @@ AGF Blendy（咖啡）· Tumix（鸡/江鱼仔高汤粉）· Seri-Aji（炒饭�
 
 ---
 
-## Canva 可编辑副本（Kaily，独立后续任务，未做）
+## Canva 可编辑副本（客户，独立后续任务，未做）
 
-Kaily 要求未来不止导出 JPEG，还要给**可编辑副本**（Canva / Illustrator），方便团队在用户离职后改；并希望未来视觉用 Canva/Illustrator 做、AI 仅辅助。Claude Design 与 Canva 有合作，可一键导出到 Canva。**作为单独后续任务**，先把图片改对再说。方向性要求，记录备查。
+客户 要求未来不止导出 JPEG，还要给**可编辑副本**（Canva / Illustrator），方便团队在用户离职后改；并希望未来视觉用 Canva/Illustrator 做、AI 仅辅助。Claude Design 与 Canva 有合作，可一键导出到 Canva。**作为单独后续任务**，先把图片改对再说。方向性要求，记录备查。
 
 ---
 
-## Kaily 修订历史（备查，长期规则已上提到顶部）
+## 客户 修订历史（备查，长期规则已上提到顶部）
 
-> Jul–Nov 五个月已全部按 Kaily 意见改完、逐张目检、备份原版后归档覆盖（备份在同目录 `<mon>-jpg_pre-kaily-original\`）。
+> Jul–Nov 五个月已全部按 客户 意见改完、逐张目检、备份原版后归档覆盖（备份在同目录 `<mon>-jpg_pre-kaily-original\`）。
 
 - **Jul（10 张）**：01 NO SUGAR·6 CAPSULES + REAL COFFEE NO SUGAR；02 水印移到包下方；03 mayo→产品名；04 LESS SUGAR·6 CAPSULES + 移位 + 删错放的绿胶囊；07 水印 Unsweetened→No Sugar；08 换 72g + UMAMI IN EVERY PINCH；09 名称移出瓶身；10 去 logo 投影。（02/09/10 第一版导出残缺，已重导 v2 修复。）
 - **Aug（9 张）**：01 去 logo 投影；07 MSG→72g；08 aji-shio chip 移开瓶盖。
