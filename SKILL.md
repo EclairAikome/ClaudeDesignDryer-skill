@@ -60,6 +60,8 @@ allowed-tools:
 2. ☑ 主人已让 Design system 把该 skill **全部内容写进它自己的 CLAUDE.md**（设计侧常驻遵守）。
 3. ☑ 跑 A 时叮嘱 Design agent：每出一张就**对照 style-guide 自检**，有违规当场逐条汇报（实测它会老实报，例如某张 Blendy 破了多条硬规则）。
 
+> **环境前提**：Chrome 扩展 MCP（`mcp__Claude_in_Chrome__*`）+ computer-use 必须可用——步骤 C/E/F 的出图抓取、粘贴喂图、下载卡可信点击全靠它们；浏览器只读（不可点）就跑不动。`allowed-tools` 只列了文件/脚本工具，这两个浏览器能力是**隐性硬前提**。
+
 > 配套的 `style-guide.md` 拷贝 + 关联说明在本 skill 的 `distilled-artwork-style-skill/`（供我编排/审计时查阅；Design 侧是经 repo 关联实时读取，不是读这份拷贝）。
 
 ---
