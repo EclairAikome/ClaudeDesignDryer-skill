@@ -6,7 +6,7 @@
 
 ## 客户 的 7 条雷区（client 反馈，逐张审计）
 
-客户 **客户** 复审 July 2026 日历后给的修改意见，归纳为 7 类长期雷区：
+客户复审了 July 2026 日历后给的修改意见，归纳为 7 类长期雷区：
 
 1. **命名/品牌词**：Blendy Portion 用 **`NO SUGAR`**（不是 `UNSWEETENED`）、**`6 CAPSULES`**（不是 `6 PODS` / `PODS`）。quiz/vote 题面同样不许出现 `UNSWEETENED`。
 2. **水印/serving-suggestion caption 压住产品包** → 移开，不与 packshot 重叠。

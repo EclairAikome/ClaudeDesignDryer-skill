@@ -1,6 +1,6 @@
 ---
 name: ig-design-pipeline
-description: "**仅批量/整月**用 Claude Design + 网页版 ChatGPT 流水线创作 Instagram 图片时调用（单张一次性 post 不走本 skill）。六步 A→F：设计半成品→出图→去背→喂图填占位→导出 1080×1350 归档；网页订阅 quota 免费出图。开跑前须确认 Design 已关联风格 skill repo。含求生协议、客户 雷区、SG-only 规则、状态机续跑。主用于 Ajinomoto 月度 IG 日历（7 SKU）。"
+description: "**仅批量/整月**用 Claude Design + 网页版 ChatGPT 流水线创作 Instagram 图片时调用（单张一次性 post 不走本 skill）。六步 A→F：设计半成品→出图→去背→喂图填占位→导出 1080×1350 归档；网页订阅 quota 免费出图。开跑前须确认 Design 已关联风格 skill repo。含求生协议、客户雷区、SG-only 规则、状态机续跑。主用于 Ajinomoto 月度 IG 日历（7 SKU）。"
 license: MIT
 compatibility: claude-code
 allowed-tools:
@@ -21,7 +21,10 @@ allowed-tools:
 
 这套 skill 把**当前实际在用**的 IG 视觉生产线固化下来：在 **Claude Design 网页**让设计 agent 出半成品，去**网页版 ChatGPT**（GPT Image 2）出食材图，**品红去背**后**粘贴喂回 Design** 填占位，最后导出 **1080×1350 JPEG** 归档。无人值守自动循环，靠求生协议 + 状态机保活。
 
-> **触发门槛**：本 skill **只在「批量 / 整月日历 / 流水线」出图时触发**。单张、一次性的 IG post 不走本 skill（那种交给 `dryfood-ig-visuals` 或直接出图）。判断标准：要不要为一整批/一个月的多张 post 跑 A→F 流程。
+> **触发门槛（三向边界，判断标准 = 要不要为一整批/一个月的多张 post 跑 A→F）**：
+> - **批量 / 整月日历 / 流水线出图 → 本 skill。** 这是唯一该触发的情形。
+> - **单张、一次性的成品 IG post（含品牌排版）→ `dryfood-ig-visuals`**（本地 Pillow 渲染那套），不是本 skill。
+> - **只是要生成/改一张图，不涉及 Claude Design 编排 → `gpt-image-2`**，也不是本 skill。
 
 > **网页出图是刻意选择（成本）**：步骤 C 用网页版 ChatGPT 的 **GPT Pro 订阅 quota 出图 = 免费**；走付费 API 一张约 **0.2 USD**。所以**默认且长期走网页路线**，不是缺 API key 的权宜之计。详见下方「调用其它 skill」。
 
